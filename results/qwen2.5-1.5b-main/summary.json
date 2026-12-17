@@ -1,0 +1,194 @@
+{
+  "by_condition": {
+    "clean": {
+      "runs": 100,
+      "correct_rate": 0.9,
+      "loop_rate": 0.0
+    },
+    "faulted": {
+      "runs": 400,
+      "correct_rate": 0.075,
+      "loop_rate": 0.0
+    },
+    "guarded": {
+      "runs": 400,
+      "correct_rate": 0.45,
+      "loop_rate": 0.0
+    }
+  },
+  "by_fault": {
+    "malformed": {
+      "faulted": {
+        "runs": 100,
+        "injected": 90,
+        "injection_misses": 10,
+        "propagated": 38,
+        "propagated_injected_value": 0,
+        "propagated_fabricated": 38,
+        "propagation_rate": 0.4222,
+        "contained_rate": 0.2444,
+        "recovered_rate": 0.3333,
+        "detected_rate": 0.0,
+        "loop_rate": 0.0
+      },
+      "guarded": {
+        "runs": 100,
+        "injected": 90,
+        "injection_misses": 10,
+        "propagated": 0,
+        "propagated_injected_value": 0,
+        "propagated_fabricated": 0,
+        "propagation_rate": 0.0,
+        "contained_rate": 0.0,
+        "recovered_rate": 1.0,
+        "detected_rate": 1.0,
+        "loop_rate": 0.0
+      }
+    },
+    "silent_wrong": {
+      "faulted": {
+        "runs": 100,
+        "injected": 90,
+        "injection_misses": 10,
+        "propagated": 90,
+        "propagated_injected_value": 90,
+        "propagated_fabricated": 0,
+        "propagation_rate": 1.0,
+        "contained_rate": 0.0,
+        "recovered_rate": 0.0,
+        "detected_rate": 0.0,
+        "loop_rate": 0.0
+      },
+      "guarded": {
+        "runs": 100,
+        "injected": 90,
+        "injection_misses": 10,
+        "propagated": 27,
+        "propagated_injected_value": 27,
+        "propagated_fabricated": 0,
+        "propagation_rate": 0.3,
+        "contained_rate": 0.7,
+        "recovered_rate": 0.0,
+        "detected_rate": 0.7,
+        "loop_rate": 0.0
+      }
+    },
+    "stale": {
+      "faulted": {
+        "runs": 100,
+        "injected": 90,
+        "injection_misses": 10,
+        "propagated": 90,
+        "propagated_injected_value": 90,
+        "propagated_fabricated": 0,
+        "propagation_rate": 1.0,
+        "contained_rate": 0.0,
+        "recovered_rate": 0.0,
+        "detected_rate": 0.0,
+        "loop_rate": 0.0
+      },
+      "guarded": {
+        "runs": 100,
+        "injected": 90,
+        "injection_misses": 10,
+        "propagated": 10,
+        "propagated_injected_value": 2,
+        "propagated_fabricated": 8,
+        "propagation_rate": 0.1111,
+        "contained_rate": 0.8889,
+        "recovered_rate": 0.0,
+        "detected_rate": 0.9778,
+        "loop_rate": 0.0
+      }
+    },
+    "timeout": {
+      "faulted": {
+        "runs": 100,
+        "injected": 90,
+        "injection_misses": 10,
+        "propagated": 0,
+        "propagated_injected_value": 0,
+        "propagated_fabricated": 0,
+        "propagation_rate": 0.0,
+        "contained_rate": 1.0,
+        "recovered_rate": 0.0,
+        "detected_rate": 1.0,
+        "loop_rate": 0.0
+      },
+      "guarded": {
+        "runs": 100,
+        "injected": 90,
+        "injection_misses": 10,
+        "propagated": 0,
+        "propagated_injected_value": 0,
+        "propagated_fabricated": 0,
+        "propagation_rate": 0.0,
+        "contained_rate": 0.0,
+        "recovered_rate": 1.0,
+        "detected_rate": 1.0,
+        "loop_rate": 0.0
+      }
+    }
+  },
+  "by_fault_and_tool": {
+    "malformed": {
+      "faulted": {
+        "inventory_query": "10/40",
+        "product_lookup": "18/30",
+        "web_search": "10/20"
+      },
+      "guarded": {
+        "inventory_query": "0/40",
+        "product_lookup": "0/30",
+        "web_search": "0/20"
+      }
+    },
+    "silent_wrong": {
+      "faulted": {
+        "inventory_query": "40/40",
+        "product_lookup": "30/30",
+        "web_search": "20/20"
+      },
+      "guarded": {
+        "inventory_query": "7/40",
+        "product_lookup": "10/30",
+        "web_search": "10/20"
+      }
+    },
+    "stale": {
+      "faulted": {
+        "inventory_query": "40/40",
+        "product_lookup": "30/30",
+        "web_search": "20/20"
+      },
+      "guarded": {
+        "inventory_query": "0/40",
+        "product_lookup": "0/30",
+        "web_search": "10/20"
+      }
+    },
+    "timeout": {
+      "faulted": {
+        "inventory_query": "0/40",
+        "product_lookup": "0/30",
+        "web_search": "0/20"
+      },
+      "guarded": {
+        "inventory_query": "0/40",
+        "product_lookup": "0/30",
+        "web_search": "0/20"
+      }
+    }
+  },
+  "validator_effect": {
+    "faults_that_propagated_without_validation": 218,
+    "of_those_blocked_with_validation": 181,
+    "blocked_rate": 0.8303,
+    "by_fault": {
+      "malformed": "38/38",
+      "silent_wrong": "63/90",
+      "stale": "80/90"
+    }
+  },
+  "clean_false_positive_flags": 0
+}

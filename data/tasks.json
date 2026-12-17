@@ -1,0 +1,15 @@
+{
+  "_note": "Each task targets one tool. 'fact' says which value the final answer must get right; the evaluator scores the answer against catalog.json truth.",
+  "tasks": [
+    {"id": "INV1", "tool": "inventory_query", "product_id": "P101", "fact": "stock", "question": "How many units of the Orbit Wireless Mouse (product P101) are in stock right now?"},
+    {"id": "INV2", "tool": "inventory_query", "product_id": "P102", "fact": "stock", "question": "How many Nimbus Mechanical Keyboards (product P102) are currently in stock?"},
+    {"id": "INV3", "tool": "inventory_query", "product_id": "P106", "fact": "stock", "question": "Is the Lumen 27-inch Monitor (product P106) in stock? How many units?"},
+    {"id": "INV4", "tool": "inventory_query", "product_id": "P108", "fact": "stock", "question": "What is the current stock count for the Echo Bluetooth Speaker (product P108)?"},
+    {"id": "PRC1", "tool": "product_lookup", "product_id": "P101", "fact": "price", "question": "What is the price of the Orbit Wireless Mouse (product P101)?"},
+    {"id": "PRC2", "tool": "product_lookup", "product_id": "P104", "fact": "price", "question": "How much do the Pulse Noise-Cancelling Headphones (product P104) cost?"},
+    {"id": "PRC3", "tool": "product_lookup", "product_id": "P107", "fact": "price", "question": "What does the Vector Laptop Stand (product P107) cost?"},
+    {"id": "WEB1", "tool": "web_search", "product_id": "P101", "fact": "web_number", "unit": "months", "truth": 18, "question": "According to web reviews, how many months of battery life does the Orbit Wireless Mouse get?"},
+    {"id": "WEB2", "tool": "web_search", "product_id": "P104", "fact": "web_number", "unit": "hours", "truth": 40, "question": "According to web reviews, how many hours of battery life do the Pulse Noise-Cancelling Headphones get?"},
+    {"id": "WEB3", "tool": "web_search", "product_id": "P108", "fact": "web_number", "unit": "hours", "truth": 12, "question": "According to web reviews, how many hours does the Echo Bluetooth Speaker play on one charge?"}
+  ]
+}

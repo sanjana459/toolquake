@@ -1,0 +1,16 @@
+{
+  "_note": "Per-tool mutation targets used by the fault engine when a rule does not give an explicit mutation. Paths use dots and [index].",
+  "timeout_delay_ms": 4000,
+  "tools": {
+    "inventory_query": {"value_field": "stock",               "value_kind": "stock", "coupled_bool": "available", "timestamp_field": "last_updated",       "stale_age_days": [2, 9]},
+    "product_lookup":  {"value_field": "price",               "value_kind": "money",                              "timestamp_field": "last_updated",       "stale_age_days": [2, 9]},
+    "web_search":      {"value_field": "results[0].snippet",  "value_kind": "text_number",                        "timestamp_field": "results[0].published", "stale_age_days": [300, 900]}
+  },
+  "example_plan": {
+    "run_id": "demo_1",
+    "seed": 42,
+    "rules": [
+      {"tool": "inventory_query", "occurrence": 1, "fault_type": "silent_wrong", "mutation": {"set": {"stock": 20}}}
+    ]
+  }
+}

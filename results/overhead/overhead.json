@@ -1,0 +1,12 @@
+{
+  "n": 300,
+  "measured_at": "2026-12-17T14:12:35+00:00",
+  "direct_median_ms": 6.82,
+  "direct_p95_ms": 12.2,
+  "proxied_median_ms": 11.39,
+  "proxied_p95_ms": 22.35,
+  "added_latency_median_ms": 4.58,
+  "paired_diff_median_ms": 4.48,
+  "proxy_internal_overhead_median_ms": 0.012,
+  "note": "Client-observed added latency includes the extra HTTP hop (client->proxy->upstream). Internal overhead is only the proxy's own processing (fault matching, JSON, tracing)."
+}

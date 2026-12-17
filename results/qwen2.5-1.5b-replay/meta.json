@@ -1,0 +1,6 @@
+{
+  "experiment": "qwen2.5-1.5b-replay",
+  "llm": "ollama:qwen2.5:1.5b",
+  "scenarios": 40,
+  "repeats": 3
+}

@@ -1,0 +1,19 @@
+# environments
+.venv/
+proxy/node_modules/
+__pycache__/
+.pytest_cache/
+
+# recordings and logs
+cassettes/
+results/**/cassettes/
+logs/*.jsonl
+*.log
+
+# runs with the scripted stand-in only test the pipeline
+results/scripted-pipeline-check/
+results/replay-scripted-check/
+
+# label sheets are filled in by hand
+results/**/to_label.csv
+.DS_Store

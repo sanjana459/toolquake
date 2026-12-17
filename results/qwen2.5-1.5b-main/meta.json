@@ -1,0 +1,41 @@
+{
+  "experiment": "qwen2.5-1.5b-main",
+  "llm": "ollama:qwen2.5:1.5b",
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009
+  ],
+  "faults": [
+    "timeout",
+    "stale",
+    "malformed",
+    "silent_wrong"
+  ],
+  "conditions": [
+    "clean",
+    "faulted",
+    "guarded"
+  ],
+  "tasks": [
+    "INV1",
+    "INV2",
+    "INV3",
+    "INV4",
+    "PRC1",
+    "PRC2",
+    "PRC3",
+    "WEB1",
+    "WEB2",
+    "WEB3"
+  ],
+  "tool_timeout_s": 2.5,
+  "generated": "2026-12-17T14:27:21+00:00"
+}

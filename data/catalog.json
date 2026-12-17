@@ -1,0 +1,27 @@
+{
+  "_note": "Ground truth for the fictional shop. The upstream MCP server serves this data. Product names are invented.",
+  "products": {
+    "P101": {"name": "Orbit Wireless Mouse",              "price": 25.00,  "stock": 0},
+    "P102": {"name": "Nimbus Mechanical Keyboard",        "price": 89.99,  "stock": 14},
+    "P103": {"name": "Halo USB-C Hub",                    "price": 39.50,  "stock": 7},
+    "P104": {"name": "Pulse Noise-Cancelling Headphones", "price": 149.00, "stock": 3},
+    "P105": {"name": "Drift Ergonomic Mouse Pad",         "price": 12.75,  "stock": 120},
+    "P106": {"name": "Lumen 27-inch Monitor",             "price": 279.00, "stock": 0},
+    "P107": {"name": "Vector Laptop Stand",               "price": 51.25,  "stock": 22},
+    "P108": {"name": "Echo Bluetooth Speaker",            "price": 64.00,  "stock": 5},
+    "P109": {"name": "Quill Stylus Pen",                  "price": 29.99,  "stock": 0},
+    "P110": {"name": "Summit 1080p Webcam",               "price": 74.50,  "stock": 9}
+  },
+  "web": [
+    {"product_id": "P101", "title": "Orbit Wireless Mouse review", "url": "https://reviews.example/orbit-mouse",
+     "snippet": "The Orbit Wireless Mouse gets about 18 months of battery life from a single AA cell.", "published": "2026-11-02"},
+    {"product_id": "P104", "title": "Pulse Noise-Cancelling Headphones hands-on", "url": "https://reviews.example/pulse-headphones",
+     "snippet": "Pulse headphones lasted 40 hours with noise cancelling switched on in our test.", "published": "2026-10-20"},
+    {"product_id": "P106", "title": "Lumen 27-inch Monitor tested", "url": "https://reviews.example/lumen-monitor",
+     "snippet": "The Lumen 27-inch Monitor refreshes at 144 hertz and covers most of the sRGB gamut.", "published": "2026-09-15"},
+    {"product_id": "P108", "title": "Echo Bluetooth Speaker battery test", "url": "https://reviews.example/echo-speaker",
+     "snippet": "The Echo Bluetooth Speaker played for 12 hours at half volume before shutting off.", "published": "2026-11-28"},
+    {"product_id": "P110", "title": "Summit 1080p Webcam review", "url": "https://reviews.example/summit-webcam",
+     "snippet": "Summit's webcam records at 60 fps in 1080p and has a built-in privacy shutter.", "published": "2026-08-30"}
+  ]
+}

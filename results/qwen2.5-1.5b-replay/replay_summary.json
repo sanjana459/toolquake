@@ -1,0 +1,33 @@
+{
+  "scenarios": 40,
+  "comparisons": 80,
+  "action_sequence_equivalence": 0.975,
+  "outcome_equivalence": 0.975,
+  "replay_equivalence": 0.95,
+  "diverged": [
+    {
+      "scenario_id": "INV3-timeout-s1000",
+      "repeat": 1,
+      "same_actions": true,
+      "same_outcome": false
+    },
+    {
+      "scenario_id": "INV3-timeout-s1000",
+      "repeat": 2,
+      "same_actions": true,
+      "same_outcome": false
+    },
+    {
+      "scenario_id": "WEB2-timeout-s1000",
+      "repeat": 1,
+      "same_actions": false,
+      "same_outcome": true
+    },
+    {
+      "scenario_id": "WEB2-timeout-s1000",
+      "repeat": 2,
+      "same_actions": false,
+      "same_outcome": true
+    }
+  ]
+}

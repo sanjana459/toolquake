@@ -1,0 +1,15 @@
+{
+  "_note": "Independent trusted reference used by the semantic validator. Deliberately PARTIAL: it covers only some products and some web facts, because in practice you rarely have a trusted copy of everything. Coverage is a knob that directly changes how many silent faults the validators can catch.",
+  "products": {
+    "P101": {"price": 25.00,  "stock": 0},
+    "P102": {"price": 89.99,  "stock": 14},
+    "P103": {"price": 39.50,  "stock": 7},
+    "P104": {"price": 149.00, "stock": 3},
+    "P105": {"price": 12.75,  "stock": 120},
+    "P106": {"price": 279.00, "stock": 0}
+  },
+  "web_facts": {
+    "https://reviews.example/orbit-mouse": [18],
+    "https://reviews.example/pulse-headphones": [40]
+  }
+}
